@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Validator](https://img.shields.io/badge/self--test-python%20scripts%2Fvalidate.py-blue)](#verify)
+[![Directory](https://img.shields.io/badge/Directory-freegeminiskills.top-2563eb)](https://www.freegeminiskills.top)
 
 A **compositional Gemini CLI extension** that prevents `GEMINI.md` context bloat using progressive disclosure: keep global rules lean (<1,500 tokens), offload specialized workflows to `.gemini/skills/*/SKILL.md`, and enforce budget discipline with `scripts/context_budget_check.py`.
 
@@ -33,3 +34,11 @@ cd gemini-cli-lean-skills-pack
 python3 scripts/validate.py
 python3 scripts/context_budget_check.py --max-tokens 1500
 ```
+
+## Live Setup Guide, Interactive Tools & More
+
+- **Setup Guide & Overview**: [Free Gemini Skills — gemini-cli-lean-skills-pack](https://www.freegeminiskills.top/tool/gemini-cli-lean-skills-pack)
+- **Browse Category**: [GEMINI.md & Rules on Free Gemini Skills](https://www.freegeminiskills.top/category/gemini-md-rules)
+- **Free Interactive Tools**: [Token Calculator, Config Generator & Quota Reset Estimator](https://www.freegeminiskills.top/tools)
+- **Guides & Playbooks**: [Practical setup guides on Free Gemini Skills](https://www.freegeminiskills.top/guides)
+- **Submit or Request Custom Work**: [Submit a skill](https://www.freegeminiskills.top/submit) · [Custom engineering & integrations](https://www.freegeminiskills.top/custom-dev)

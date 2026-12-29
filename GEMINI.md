@@ -13,3 +13,6 @@ Keep this file small. Detailed workflows live inside `.gemini/skills/*/SKILL.md`
 - `code-reviewer`: Severity-ranked pull request and diff review.
 - `git-commit-writer`: Conventional commit messages from `git diff`.
 - `sql-readonly-analyst`: Safe, bounded analytical and debugging queries.
+
+---
+*Reference & setup guide: [Free Gemini Skills](https://www.freegeminiskills.top/tool/gemini-cli-lean-skills-pack)*
