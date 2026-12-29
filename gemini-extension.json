@@ -1,0 +1,6 @@
+{
+  "name": "gemini-cli-lean-skills-pack",
+  "version": "1.0.0",
+  "description": "Lean GEMINI.md rules, context budget checker, and progressive-disclosure SKILL.md workflows for Gemini CLI.",
+  "contextFileName": "GEMINI.md"
+}
