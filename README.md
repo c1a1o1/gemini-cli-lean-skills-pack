@@ -35,6 +35,8 @@ python3 scripts/validate.py
 python3 scripts/context_budget_check.py --max-tokens 1500
 ```
 
+> **More in this category:** Browse **107+ free GEMINI.md & Rules skills** (860+ total in the directory) on [Free Gemini Skills](https://www.freegeminiskills.top/category/gemini-md-rules).
+
 ## Live Setup Guide, Interactive Tools & More
 
 - **Setup Guide & Overview**: [Free Gemini Skills — gemini-cli-lean-skills-pack](https://www.freegeminiskills.top/tool/gemini-cli-lean-skills-pack)
